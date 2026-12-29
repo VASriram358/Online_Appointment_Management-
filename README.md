@@ -194,7 +194,7 @@ The main objective of this project is to simplify appointment scheduling by prov
 <img width="300" height="500" alt="1000109313" src="https://github.com/user-attachments/assets/e8f2725b-a5da-4dbd-8229-7787df396db6" />
 <img width="300" height="500" alt="1000109314" src="https://github.com/user-attachments/assets/fc8a54fc-167d-4b05-8bd2-b1c502da4ea9" />
 
-## Business-side
+## vendor-side
 <img width="300" height="500" alt="1000109304" src="https://github.com/user-attachments/assets/d6708aed-d0f3-4e28-b785-8d2f7f5dc5e9" />
 <img width="300" height="500" alt="1000109315" src="https://github.com/user-attachments/assets/f341f4b9-4829-4a11-a2e2-148287dc2c1a" />
 
